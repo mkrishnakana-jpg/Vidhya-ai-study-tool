@@ -1,0 +1,7 @@
+{
+  "name": "VidyaAI",
+  "description": "AI Study & Career Coach for Indian students with daily timetables, doubt solving, adaptive tests, college predictor, and CampusConnect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
